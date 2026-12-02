@@ -23,7 +23,7 @@ catalog:
   eslint-plugin-better-tailwindcss: ^4.6.0
   eslint-plugin-perfectionist: ^5.9.1
   uuid: ^14.0.1
-  vitest: ^4.1.9
+  vitest: ^4.1.12
   zod: ^4.4.3
   '@tanstack/db': ^0.6.10
   '@tanstack/browser-db-sqlite-persistence': ^0.2.2
