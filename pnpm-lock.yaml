@@ -218,8 +218,8 @@ catalogs:
       specifier: ^0.13.11
       version: 0.13.11
     '@tanstack/browser-db-sqlite-persistence':
-      specifier: ^0.2.2
-      version: 0.2.2
+      specifier: ^0.2.37
+      version: 0.2.37
     '@tanstack/db':
       specifier: ^0.6.10
       version: 0.6.10
@@ -289,6 +289,9 @@ catalogs:
     vite:
       specifier: ^8.1.0
       version: 8.1.6
+    vitest:
+      specifier: ^4.1.9
+      version: 4.1.11
     zod:
       specifier: ^4.4.3
       version: 4.4.3
@@ -465,7 +468,7 @@ importers:
         version: link:../shared
       '@tanstack/browser-db-sqlite-persistence':
         specifier: 'catalog:'
-        version: 0.2.2(@journeyapps/wa-sqlite@1.7.0)(typescript@6.0.3)
+        version: 0.2.37(@journeyapps/wa-sqlite@1.7.0)(typescript@6.0.3)
       '@tanstack/db':
         specifier: 'catalog:'
         version: 0.6.10(typescript@6.0.3)
@@ -2141,8 +2144,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/browser-db-sqlite-persistence@0.2.2':
-    resolution: {integrity: sha512-2iueaHs8sAEDKoKM21Gn9JMjoEuN+9EE04SBApUl15ClIyB0cN3GIk2XS5+vw5lwy58n0Gvjs19U7u8pvZ4b6Q==}
+  '@tanstack/browser-db-sqlite-persistence@0.2.37':
+    resolution: {integrity: sha512-ftGMP5X906NoOi/S9TSwSQJ3saemgdF9kJbD9016kGQFSXwYwlvLFZx1QxoHh+AI5bpWGqxq8WwKbJaYcNrJ0A==}
     peerDependencies:
       '@journeyapps/wa-sqlite': ^1.4.1
       typescript: '>=4.7'
@@ -2152,8 +2155,18 @@ packages:
     peerDependencies:
       typescript: '>=4.7'
 
-  '@tanstack/db-sqlite-persistence-core@0.2.2':
-    resolution: {integrity: sha512-wPC5CL8NTOUWH4wX3A7cp8bXtTwz7Hm+qcyzsd2ZutiyW4f+U04ogrqwTh0da5GcwiLGqQ0hHfPAan82Z/bccQ==}
+  '@tanstack/db-ivm@0.2.0':
+    resolution: {integrity: sha512-AuMuGzVdWR5qzJPRYajmrUp95vMo0duvMZ0zBjMOvaI9rkh2GHZWCsJ/p7s81UN4Lep6HHJjahnYUF+XVL0+AQ==}
+    peerDependencies:
+      typescript: '>=4.7'
+
+  '@tanstack/db-sqlite-persistence-core@0.4.12':
+    resolution: {integrity: sha512-lGBkWTtnKB5ZE7rN87S3O1SSNNhGRDokHGil3UyR+YRcjk52JeZzVYufXJGs12I31L+6srTRM6/sWBUPg3e27Q==}
+    peerDependencies:
+      typescript: '>=4.7'
+
+  '@tanstack/db@0.15.2':
+    resolution: {integrity: sha512-s7CR8kOgkF1oPEGyKWItWHsg7U3hhQQu+k9CPjjAWwS6wzWVvjCbHbu/xnJvO1aPe7v3SBwo1tf6CMyKjNPNxg==}
     peerDependencies:
       typescript: '>=4.7'
 
@@ -5461,7 +5474,7 @@ snapshots:
       '@commitlint/top-level': 21.0.2
       '@commitlint/types': 21.1.0
       git-raw-commits: 5.0.1(conventional-commits-parser@6.4.0)
-      tinyexec: 1.2.4
+      tinyexec: 1.4.0
     transitivePeerDependencies:
       - conventional-commits-filter
       - conventional-commits-parser
@@ -6404,10 +6417,10 @@ snapshots:
       tailwindcss: 4.3.1
       vite: 8.1.6(@types/node@26.0.1)(jiti@2.7.0)(yaml@2.9.0)
 
-  '@tanstack/browser-db-sqlite-persistence@0.2.2(@journeyapps/wa-sqlite@1.7.0)(typescript@6.0.3)':
+  '@tanstack/browser-db-sqlite-persistence@0.2.37(@journeyapps/wa-sqlite@1.7.0)(typescript@6.0.3)':
     dependencies:
       '@journeyapps/wa-sqlite': 1.7.0
-      '@tanstack/db-sqlite-persistence-core': 0.2.2(typescript@6.0.3)
+      '@tanstack/db-sqlite-persistence-core': 0.4.12(typescript@6.0.3)
       typescript: 6.0.3
 
   '@tanstack/db-ivm@0.1.18(typescript@6.0.3)':
@@ -6416,10 +6429,22 @@ snapshots:
       sorted-btree: 1.8.1
       typescript: 6.0.3
 
-  '@tanstack/db-sqlite-persistence-core@0.2.2(typescript@6.0.3)':
+  '@tanstack/db-ivm@0.2.0(typescript@6.0.3)':
+    dependencies:
+      fractional-indexing: 3.4.0
+      typescript: 6.0.3
+
+  '@tanstack/db-sqlite-persistence-core@0.4.12(typescript@6.0.3)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      '@tanstack/db': 0.6.10(typescript@6.0.3)
+      '@tanstack/db': 0.15.2(typescript@6.0.3)
+      typescript: 6.0.3
+
+  '@tanstack/db@0.15.2(typescript@6.0.3)':
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      '@tanstack/db-ivm': 0.2.0(typescript@6.0.3)
+      '@tanstack/pacer-lite': 0.2.2
       typescript: 6.0.3
 
   '@tanstack/db@0.6.10(typescript@6.0.3)':
